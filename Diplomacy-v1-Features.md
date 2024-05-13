@@ -1,4 +1,4 @@
-This is the current version of Diplomacy. Its key features are:
+This is the current version of Diplomacy. Its key features:
 * [Messengers](#messengers)
 * [Alliances](#alliances)
 * [Non-Aggression Pacts](#non-aggression-pacts)
