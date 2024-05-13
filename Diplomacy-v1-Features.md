@@ -15,7 +15,8 @@ This is the current version of Diplomacy. Its key features:
 Messengers can be sent to any character through that character's Encyclopedia page. Messengers can also be sent to kingdom leaders through the Kingdom Diplomacy page. Sending messengers costs influence. These costs can be configured through the Mod Options page on the main menu. 
 Note: As of v1.1.5 messengers will not arrive when the player is engaged in another event, like a siege, raid, or staying at a settlement. This was done to prevent some crashes until I am able to work it out. If the player is on the world map doing other things, messengers will arrive.
 
-# Alliances
+# Diplomatic Actions
+## Alliances
 Factions can form alliances with one another. Allies cannot declare war on one another. Alliances in Diplomacy Fixes are defensive alliances (as of v1.5.7) where a faction will declare war on an aggressor of their ally. Factions will not declare war if their ally is the aggressor in a war.
 Willingness to form an alliance is based on:
 * Existing Alliances (kingdoms with existing alliances usually do not want to ally)
@@ -24,7 +25,7 @@ Willingness to form an alliance is based on:
 * Kingdom Strength (weaker factions want to ally)
 * Expansionism (the lower your faction's expansionism, the better)
 
-# Non-Aggression Pacts
+## Non-Aggression Pacts
 Factions can form non-aggression pacts with one another. These are limited duration agreements (configurable in the mod options) that prevent these factions from declaring war on one another.
 
 # Grant fiefs to clans in your kingdom
