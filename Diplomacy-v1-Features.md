@@ -12,12 +12,16 @@ This is the current version of Diplomacy. Its key features:
 * [Influence Balancing](#influence-balancing)
 
 # Messengers
-Messengers can be sent to any character through that character's Encyclopedia page. Messengers can also be sent to kingdom leaders through the Kingdom Diplomacy page. Sending messengers costs influence. These costs can be configured through the Mod Options page on the main menu. 
-Note: As of v1.1.5 messengers will not arrive when the player is engaged in another event, like a siege, raid, or staying at a settlement. This was done to prevent some crashes until I am able to work it out. If the player is on the world map doing other things, messengers will arrive.
+Messengers can be sent to any character through that character's Encyclopedia page. Messengers can also be sent to kingdom leaders through the Kingdom Diplomacy page. Sending messengers costs influence. These costs can be configured through the Mod Options page on the main menu.
 
-# Diplomatic Actions
+Messengers will not arrive when the player or recipient is engaged in another event, like a siege, raid, or staying at a settlement.
+
+# New Diplomatic Actions
+There are several new diplomatic states for both the player and the AI.
+
 ## Alliances
-Factions can form alliances with one another. Allies cannot declare war on one another. Alliances in Diplomacy Fixes are defensive alliances (as of v1.5.7) where a faction will declare war on an aggressor of their ally. Factions will not declare war if their ally is the aggressor in a war.
+Factions can form alliances with one another. Allies cannot declare war on one another. Alliances in Diplomacy are defensive alliances where a faction will declare war on an aggressor of their ally. Factions will not declare war if their ally is the aggressor in a war.
+
 Willingness to form an alliance is based on:
 * Existing Alliances (kingdoms with existing alliances usually do not want to ally)
 * Relations between the faction leaders (higher relation is better)
@@ -28,11 +32,14 @@ Willingness to form an alliance is based on:
 ## Non-Aggression Pacts
 Factions can form non-aggression pacts with one another. These are limited duration agreements (configurable in the mod options) that prevent these factions from declaring war on one another.
 
-# Grant fiefs to clans in your kingdom
+# Better Fief Management
+There are several fief management improvements.
+
+## Grant fiefs to clans in your kingdom
 As a ruler of a kingdom, the player can grant fiefs to other clans in their kingdom. Granting fiefs will raise relations with that clan, with the relation gain related to the prosperity of the fief. The higher the prosperity, the higher the relation gain. A ruler may want to claim fiefs for themselves to later grant them to their clan of choice.
 
-# Claiming fiefs that you captured
-The ability to claim player-taken settlements without a vote was introduced in v1.1.3. Immediately upon taking a settlement, you will have the option to claim it for yourself. This will bypass the vote and give you your settlement!
+## Claiming fiefs that you captured
+The ability to claim player-taken settlements without a vote. Immediately upon taking a settlement, you will have the option to claim it for yourself. This will bypass the vote and give you your settlement!
 
 # Improved Diplomacy User Interface
 This mod redesigns some of the user interfaces in the game to show valuable information to the player. The Kingdom Management Diplomacy page has received numerous updates. Various features have also been added to the Kingdom Management Clan page and Encyclopedia.
