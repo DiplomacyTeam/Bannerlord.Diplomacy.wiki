@@ -1,1 +1,1 @@
-Version of Diplomacy being developed
+This is the version of Diplomacy being developed. Anything listed here is either WIP or a planned feature. 
