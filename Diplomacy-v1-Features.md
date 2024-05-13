@@ -16,7 +16,7 @@ Messengers can be sent to any character through that character's Encyclopedia pa
 
 Messengers will not arrive when the player or recipient is engaged in another event, like a siege, raid, or staying at a settlement.
 
-# New Diplomatic Actions
+# New Diplomatic States
 There are several new diplomatic states for both the player and the AI.
 
 ## Alliances
